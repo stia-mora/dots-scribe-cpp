@@ -1,0 +1,21 @@
+dots-scribe-cpp v0.1.0
+Independent community port by stia-mora. Apache License 2.0.
+
+Upstream dots.scribe by Dots Studio, Apache License 2.0
+https://github.com/studio-dots-ai/dots.scribe/tree/19149aa87a227b618d04c93f5d459e0ba0f2d03e
+See THIRD_PARTY_NOTICES.md for upstream credits.
+
+This project adds a mixed-precision audio-only conversion, a Windows
+llama.cpp embedding decoder, a resident Python runner and recording-local
+speaker matching. Upstream prompts and processing are loaded via the
+pinned Python package. Model weights are downloaded separately.
+
+Bundled headers: llama.cpp b13043, Copyright (c) 2023-2026 The ggml authors.
+https://github.com/ggml-org/llama.cpp/releases/tag/b13043
+MIT terms in native/LICENSE.llama.cpp. Runtime DLLs come from that release.
+
+Unmodified WeSpeaker ResNet34-LM checkpoint, downloaded separately
+from pyannote/wespeaker-voxceleb-resnet34-LM, credited to WeSpeaker
+and pyannote, under Creative Commons Attribution 4.0.
+https://huggingface.co/pyannote/wespeaker-voxceleb-resnet34-LM
+https://creativecommons.org/licenses/by/4.0/

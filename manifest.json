@@ -1,0 +1,72 @@
+[
+  {
+    "Path": "model-00001-of-00013.safetensors",
+    "Size": 5153760064,
+    "Sha256": "43fc72b2fccf2bb35766754ae06831220b8aed044c248e40d134c6c65058c8fc"
+  },
+  {
+    "Path": "model-00002-of-00013.safetensors",
+    "Size": 5151902976,
+    "Sha256": "9ca17f7174cb7bc3875e0d7fd357deba6564c17fe3e959c6cad474aff7bff200"
+  },
+  {
+    "Path": "model-00003-of-00013.safetensors",
+    "Size": 5151902944,
+    "Sha256": "72c310a4614bd948e7801f1841c3ae0c46f181eada4df109d4d229d43c43250f"
+  },
+  {
+    "Path": "model-00004-of-00013.safetensors",
+    "Size": 5151902536,
+    "Sha256": "d13f952bb9a1fc9844d9ad8a16487b6b2c2ed56900289b2b9cdec1b321c03149"
+  },
+  {
+    "Path": "model-00005-of-00013.safetensors",
+    "Size": 5151902936,
+    "Sha256": "b9eb5506dbbb69dec6b9fbf137d0fc587182ef64f0b3c10251911f3dbc936c33"
+  },
+  {
+    "Path": "model-00006-of-00013.safetensors",
+    "Size": 5151902928,
+    "Sha256": "a64f027639ffb92b3d77290313bb0dac5e0486d8dd54b27051c65dfce16a7131"
+  },
+  {
+    "Path": "model-00007-of-00013.safetensors",
+    "Size": 5151902536,
+    "Sha256": "133950ee90dd3a3009bdaa46d2057f302218dabdc66df99967386b9a2852eefd"
+  },
+  {
+    "Path": "model-00008-of-00013.safetensors",
+    "Size": 5152435448,
+    "Sha256": "9487ce85a1a9fac5e9f767bdcfd2c882826049e876d8a57540565ebab7df9031"
+  },
+  {
+    "Path": "model-00009-of-00013.safetensors",
+    "Size": 5151902584,
+    "Sha256": "4eadb05645d5e32ec24ac16460fa2579f0cc70c64fc0422e76859c088f097a7b"
+  },
+  {
+    "Path": "model-00010-of-00013.safetensors",
+    "Size": 5151902960,
+    "Sha256": "77193e80dac5133253f6f4390b8504e778349182ae73cf9c567d1a67c80bbb95"
+  },
+  {
+    "Path": "model-00011-of-00013.safetensors",
+    "Size": 5151902760,
+    "Sha256": "93fc4aff414ca44a42d18975657767f7a7382e62534184c71b736148eba49f87"
+  },
+  {
+    "Path": "model-00012-of-00013.safetensors",
+    "Size": 5151901304,
+    "Sha256": "d6c240420cc3f6beba12f4992fa7be8953aa0ee5321ef911fea5acbda65f9bdf"
+  },
+  {
+    "Path": "model-00013-of-00013.safetensors",
+    "Size": 1615776960,
+    "Sha256": "a3423bb3675d67b101763d1542bd54e5e2227aeba2f450f949ea7f71fc6685af"
+  },
+  {
+    "Path": "model.safetensors.index.json",
+    "Size": 1928754,
+    "Sha256": "192636481e0a633228d9e0a5fe74bbdd083576781024d670fd6da9a33bc9ef8f"
+  }
+]
